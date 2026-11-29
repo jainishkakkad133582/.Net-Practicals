@@ -1,0 +1,26 @@
+@host = https://localhost:7280
+
+### Get all campus service requests
+GET {{host}}/api/service-requests
+
+### Get one service request (replace 1 with an existing ID)
+GET {{host}}/api/service-requests/1
+
+### Create a service request
+POST {{host}}/api/service-requests
+Content-Type: application/json
+
+{
+  "studentName": "Riya Desai",
+  "enrollmentNo": "CE24004",
+  "category": "IT Support",
+  "description": "The Wi-Fi connection is not working in the library."
+}
+
+### Change a request status (replace 1 with an existing ID)
+PATCH {{host}}/api/service-requests/1/status
+Content-Type: application/json
+
+{
+  "status": "In Progress"
+}

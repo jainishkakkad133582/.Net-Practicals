@@ -1,0 +1,95 @@
+[
+  {
+    "ContainingType": "SmartCampusPortal.Controllers.ServiceRequestsApiController",
+    "Method": "GetAll",
+    "RelativePath": "api/service-requests",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[SmartCampusPortal.Models.ServiceRequest, SmartCampusPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SmartCampusPortal.Controllers.ServiceRequestsApiController",
+    "Method": "Create",
+    "RelativePath": "api/service-requests",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "input",
+        "Type": "SmartCampusPortal.Models.ServiceRequestInput",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SmartCampusPortal.Models.ServiceRequest",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SmartCampusPortal.Controllers.ServiceRequestsApiController",
+    "Method": "GetById",
+    "RelativePath": "api/service-requests/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SmartCampusPortal.Models.ServiceRequest",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SmartCampusPortal.Controllers.ServiceRequestsApiController",
+    "Method": "UpdateStatus",
+    "RelativePath": "api/service-requests/{id}/status",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "input",
+        "Type": "SmartCampusPortal.Models.StatusUpdateInput",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
